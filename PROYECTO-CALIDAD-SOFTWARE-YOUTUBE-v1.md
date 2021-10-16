@@ -28,4 +28,3 @@ Link: [YouTube](https://www.youtube.com/)
 
 12. Administrar Compras y Membresías
 
-![Youtube - Página Principal](D:\Gino\CLASES VIRTUALES\NOVENO CICLO\CALIDAD SOFTWARE\Youtube.JPG)
