@@ -27,3 +27,5 @@ Link: [YouTube](https://www.youtube.com/)
 11. Denunciar Video 
 
 12. Administrar Compras y Membresías
+
+![Youtube - Página Principal](D:\Gino\CLASES VIRTUALES\NOVENO CICLO\CALIDAD SOFTWARE\Youtube.JPG)
